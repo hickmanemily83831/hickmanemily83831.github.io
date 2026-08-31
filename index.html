@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>亚洲 自拍 欧美 小说 综合_热门影剧</title>
+    <meta name="description" content="小宝探花视频在线播放平台，提供高清画质与流畅观影体验。精选热门剧集、口碑佳作与独家内容，覆盖多元题材，满足不同观众需求。智能推荐系统为你发现好剧，无需额外下载，点击即播，随时享受精彩剧集。现在就开启你的观影之旅，畅享视觉盛宴！">
+    <meta name="keywords" content="小宝探花视频在线播放,小宝探花,在线视频,高清播放,影视观看,探花奇案,大宋探花郎">
+    <style>
+        /* ========== 全局变量 ========== */
+        :root {
+            --primary: #7c5cfc;
+            --primary-light: #a78bfa;
+            --accent: #2dd4bf;
+            --bg-dark: #0b0d1a;
+            --bg-card: rgba(255, 255, 255, 0.055);
+            --text-main: #f1f5f9;
+            --text-sub: #94a3b8;
+            --radius-pill: 70px;
+            --radius-lg: 24px;
+            --shadow-card: 0 10px 40px rgba(0, 0, 0, 0.35);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --nav-h: 68px;
+            --container: 1200px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--text-main);
+            background: var(--bg-dark);
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+            animation: pageFadeIn 0.7s ease;
+        }
+        @keyframes pageFadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        /* 粒子背景 */
+        #particle-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        /* 滚动进度条 */
+        #progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 10000;
+            transition: width 0.1s linear;
+        }
+        /* ========== 导航栏 ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-h);
+            background: rgba(11, 13, 26, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 999;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .navbar-inner {
+            max-width: var(--container);
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .navbar-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            stroke: #fff;
+            stroke-width: 2;
+            fill: none;
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+        .navbar-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        .navbar-menu li a {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-sub);
+            transition: var(--transition);
+            padding: 6px 0;
+            border-bottom: 2px solid transparent;
+        }
+        .navbar-menu li a:hover {
+            color: var(--text-main);
+            border-bottom-color: var(--primary);
+        }
+        /* ========== Banner ========== */
+        .banner {
+            position: relative;
+            height: 65vh;
+            min-height: 600px;
+            background: linear-gradient(135deg, #0b0d1a 0%, #151a30 50%, #1a1038 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 24px 0;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .banner::before,
+        .banner::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            pointer-events: none;
+            animation: glowPulse 6s ease-in-out infinite alternate;
+        }
+        .banner::before {
+            width: 400px;
+            height: 400px;
+            background: rgba(124, 92, 252, 0.35);
+            top: 10%;
+            left: 5%;
+        }
+        .banner::after {
+            width: 350px;
+            height: 350px;
+            background: rgba(45, 212, 191, 0.25);
+            bottom: 10%;
+            right: 8%;
+            animation-delay: 2s;
+        }
+        @keyframes glowPulse {
+            0% { transform: scale(1) translate(0, 0); opacity: 0.7; }
+            100% { transform: scale(1.15) translate(20px, -15px); opacity: 1; }
+        }
+        .banner-content {
+            max-width: var(--container);
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            z-index: 2;
+            position: relative;
+        }
+        .banner-left {
+            flex: 1.1;
+            max-width: 580px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50px;
+            padding: 6px 18px;
+            font-size: 13px;
+            color: #fff;
+            backdrop-filter: blur(8px);
+            margin-bottom: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .banner-tag .arrow {
+            font-size: 16px;
+            line-height: 1;
+        }
+        .banner h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.25;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+        .banner-desc {
+            font-size: 16px;
+            color: #cbd5e1;
+            max-width: 480px;
+            margin-bottom: 24px;
+            line-height: 1.8;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+        .banner-tags .tag-pill {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50px;
+            padding: 5px 16px;
+            font-size: 13px;
+            color: #e2e8f0;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 32px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 6px 24px rgba(124, 92, 252, 0.35);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 32px rgba(124, 92, 252, 0.45);
+        }
+        .btn-ghost {
+            background: transparent;
+            color: #e2e8f0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 32px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-ghost:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.35);
+        }
+        /* Banner 右栏 - 电脑窗口 */
+        .banner-right {
+            flex: 0.9;
+            min-width: 460px;
+        }
+        .window-wrap {
+            background: rgba(15, 17, 32, 0.95);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            animation: floatWindow 5s ease-in-out infinite alternate;
+        }
+        @keyframes floatWindow {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-10px); }
+        }
+        .window-topbar {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            background: #11152a;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .window-topbar .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .dot-red { background: #ff5f57; }
+        .dot-yellow { background: #febc2e; }
+        .dot-green { background: #28c840; }
+        .window-url {
+            margin-left: 12px;
+            font-size: 12px;
+            color: #64748b;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3px 12px;
+            border-radius: 20px;
+            flex: 1;
+            text-align: center;
+        }
+        .window-body {
+            display: flex;
+            padding: 24px;
+            gap: 20px;
+        }
+        .window-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100px;
+            flex-shrink: 0;
+        }
+        .window-app-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        .window-app-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #e2e8f0;
+            text-align: center;
+        }
+        .window-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .window-center svg {
+            width: 160px;
+            height: 160px;
+            transform: rotate(-90deg);
+        }
+        .ring-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.1);
+            stroke-width: 10;
+        }
+        .ring-bar {
+            fill: none;
+            stroke: url(#ringGradient);
+            stroke-width: 10;
+            stroke-linecap: round;
+            stroke-dasharray: 502.65;
+            stroke-dashoffset: 75.4;
+            animation: ringRotate 8s ease-in-out infinite alternate;
+        }
+        @keyframes ringRotate {
+            0% { stroke-dashoffset: 100; }
+            100% { stroke-dashoffset: 60; }
+        }
+        .ring-text {
+            position: absolute;
+            font-size: 28px;
+            font-weight: 800;
+            color: #fff;
+        }
+        .ring-label {
+            position: absolute;
+            font-size: 11px;
+            color: var(--text-sub);
+            top: 58%;
+        }
+        .window-right {
+            width: 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 18px;
+        }
+        .param-item {
+            text-align: center;
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+        }
+        .param-item .num {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .param-item .label {
+            font-size: 11px;
+            color: var(--text-sub);
+        }
+        /* ========== 横切通用模块 ========== */
+        .section {
+            position: relative;
+            z-index: 1;
+            padding: 90px 24px;
+            max-width: var(--container);
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-header h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+        .section-header .sub {
+            color: var(--text-sub);
+            font-size: 15px;
+        }
+        .section-header .divider-line {
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 10px;
+            margin: 16px auto 0;
+        }
+        /* ========== 核心优势 ========== */
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: var(--radius-pill);
+            padding: 40px 32px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(124, 92, 252, 0.35);
+            box-shadow: var(--shadow-card);
+            background: rgba(255, 255, 255, 0.09);
+        }
+        .advantage-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 26px;
+            color: #fff;
+        }
+        .advantage-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+        .advantage-card p {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+        }
+        /* ========== 精选视频 ========== */
+        .video-section {
+            background: #0d1020;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(124, 92, 252, 0.3);
+            box-shadow: var(--shadow-card);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            background: linear-gradient(135deg, #1e1b4b, #312e81);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-thumbnail .category-tag {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 12px;
+            color: #fff;
+            backdrop-filter: blur(4px);
+        }
+        .video-thumbnail .category-tag i {
+            font-size: 13px;
+        }
+        .play-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        .play-btn::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 0;
+            border-top: 8px solid transparent;
+            border-bottom: 8px solid transparent;
+            border-left: 12px solid #1e1b4b;
+            margin-left: 4px;
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: #fff;
+        }
+        .video-duration {
+            position: absolute;
+            right: 14px;
+            bottom: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 8px;
+            padding: 2px 10px;
+            font-size: 12px;
+            color: #fff;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 12px;
+            color: var(--text-sub);
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 30px;
+            padding: 3px 12px;
+            font-size: 12px;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.07);
+            color: var(--text-sub);
+            border-radius: 30px;
+            padding: 3px 12px;
+            font-size: 12px;
+        }
+        /* ========== 相关资讯 ========== */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+            transition: var(--transition);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(124, 92, 252, 0.3);
+            box-shadow: var(--shadow-card);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.5;
+            height: 3em;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            margin-bottom: 12px;
+        }
+        .news-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--text-sub);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .news-link:hover {
+            color: var(--primary-light);
+        }
+        /* ========== FAQ ========== */
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: rgba(124, 92, 252, 0.25);
+            box-shadow: var(--shadow-card);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 28px;
+            cursor: pointer;
+            user-select: none;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-light);
+            transition: var(--transition);
+        }
+        .faq-question i {
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+        .faq-question .faq-icon-arrow {
+            margin-left: auto;
+            transition: transform 0.3s;
+            color: var(--text-sub);
+            font-size: 14px;
+        }
+        .faq-item.active .faq-icon-arrow {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 28px;
+            color: var(--text-sub);
+            font-size: 15px;
+            line-height: 1.9;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding-bottom: 24px;
+        }
+        .faq-answer ul {
+            padding-left: 18px;
+        }
+        .faq-answer li {
+            margin-bottom: 6px;
+        }
+        /* ========== 评论模块 ========== */
+        .comment-section {
+            background: #0d1020;
+        }
+        .comment-container {
+            display: flex;
+            gap: 40px;
+            max-width: var(--container);
+            margin: 0 auto;
+        }
+        .comment-form-wrap {
+            flex: 0 0 360px;
+        }
+        .comment-form-wrap .inner {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            position: sticky;
+            top: 100px;
+        }
+        .comment-form-wrap input,
+        .comment-form-wrap textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 12px 16px;
+            color: var(--text-main);
+            font-size: 14px;
+            margin-bottom: 16px;
+            outline: none;
+            transition: var(--transition);
+            font-family: inherit;
+            resize: vertical;
+        }
+        .comment-form-wrap input:focus,
+        .comment-form-wrap textarea:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .comment-form-wrap textarea {
+            min-height: 120px;
+        }
+        .comment-submit {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .comment-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(124, 92, 252, 0.35);
+        }
+        .comment-list-area {
+            flex: 1;
+            min-width: 0;
+        }
+        .comment-list {
+            max-height: 680px;
+            overflow-y: auto;
+            padding-right: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .comment-list::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+        }
+        .comment-list::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        .comment-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            padding: 20px 22px;
+            transition: var(--transition);
+        }
+        .comment-card:hover {
+            border-color: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-username {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .comment-time {
+            margin-left: auto;
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .comment-tag-row {
+            margin-bottom: 8px;
+        }
+        .comment-tag-row .tag-comment {
+            display: inline-block;
+            background: rgba(124, 92, 252, 0.15);
+            color: var(--primary-light);
+            border-radius: 30px;
+            padding: 2px 12px;
+            font-size: 12px;
+            margin-right: 4px;
+        }
+        .comment-text {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+        .comment-footer {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .comment-footer .reply-btn {
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-footer .reply-btn:hover {
+            color: var(--primary-light);
+        }
+        .comment-footer .like-icon,
+        .comment-footer .reply-icon {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-footer .like-icon:hover,
+        .comment-footer .reply-icon:hover {
+            color: var(--primary-light);
+        }
+        .comment-list-footer-tip {
+            text-align: center;
+            color: var(--text-sub);
+            font-size: 13px;
+            padding: 20px 0 0;
+        }
+        .comment-list-footer-tip i {
+            display: block;
+            margin-top: 4px;
+            animation: bounceDown 2s infinite;
+        }
+        @keyframes bounceDown {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(6px); }
+        }
+        /* ========== 页脚 ========== */
+        .site-footer {
+            background: #090b16;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 40px 24px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .site-footer p {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .site-footer .copyright {
+            font-size: 13px;
+            color: #475569;
+            margin-top: 12px;
+        }
+        /* ========== 响应式 ========== */
+        @media (max-width: 960px) {
+            .banner {
+                height: auto;
+                min-height: 0;
+                padding: 90px 20px 40px;
+            }
+            .banner-content {
+                flex-direction: column;
+                gap: 40px;
+            }
+            .banner-right {
+                min-width: 0;
+                width: 100%;
+                max-width: 520px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-container {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                flex: 1;
+            }
+            .window-body {
+                flex-wrap: wrap;
+            }
+        }
+        @media (max-width: 600px) {
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .navbar-menu {
+                gap: 16px;
+                font-size: 14px;
+            }
+            .navbar-menu li a {
+                font-size: 13px;
+            }
+            .banner h1 {
+                font-size: 28px;
+            }
+            .section {
+                padding: 60px 16px;
+            }
+            .window-body {
+                flex-direction: column;
+            }
+            .window-left,
+            .window-right {
+                width: 100%;
+                flex-direction: row;
+                justify-content: center;
+                gap: 12px;
+            }
+            .window-center {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 粒子背景层 -->
+    <canvas id="particle-bg"></canvas>
+    <!-- 滚动进度条 -->
+    <div id="progress-bar"></div>
+    <!-- ==================== 导航栏 ==================== -->
+    <header class="navbar">
+        <div class="navbar-inner">
+            <div class="navbar-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2C7.5 2 4 5.5 4 10c0 5 8 12 8 12s8-7 8-12c0-4.5-3.5-8-8-8z" />
+                        <path d="M12 2c2.5 3 4 5.5 4 8 0 2.5-1.5 4-4 4-2.5 0-4-1.5-4-4 0-2.5 1.5-5 4-8z" fill="rgba(255,255,255,0.2)" />
+                        <circle cx="12" cy="10" r="2" fill="currentColor" stroke="none" />
+                    </svg>
+                </div>
+                <span class="logo-text">小宝探花</span>
+            </div>
+            <nav>
+                <ul class="navbar-menu">
+                    <li><a href="#section-advantage">核心优势</a></li>
+                    <li><a href="#section-video">精选视频</a></li>
+                    <li><a href="#section-news">相关资讯</a></li>
+                    <li><a href="#section-faq">常见问题</a></li>
+                    <li><a href="#section-comment">用户留言</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- ==================== 首屏 Banner ==================== -->
+    <section class="banner" id="banner">
+        <div class="banner-content">
+            <!-- 左栏 -->
+            <div class="banner-left">
+                <div class="banner-tag">
+                    <span class="arrow">→</span> 小宝探花视频在线播放
+                </div>
+                <h1>小宝探花视频在线播放</h1>
+                <p class="banner-desc">小宝探花视频在线播放平台，汇聚海量高清影视资源，覆盖悬疑、喜剧、历史、动作等多种题材，24小时不间断更新，带给你极致的观影体验。</p>
+                <div class="banner-tags">
+                    <span class="tag-pill">高清画质</span>
+                    <span class="tag-pill">极速播放</span>
+                    <span class="tag-pill">多端同步</span>
+                    <span class="tag-pill">智能推荐</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-video" class="btn-primary">立即观看</a>
+                    <a href="#section-advantage" class="btn-ghost">了解更多</a>
+                </div>
+            </div>
+            <!-- 右栏：电脑窗口 -->
+            <div class="banner-right">
+                <div class="window-wrap">
+                    <div class="window-topbar">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                        <span class="window-url">https://www.xiaobaotanhua.com</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="window-left">
+                            <div class="window-app-icon">🌸</div>
+                            <div class="window-app-name">小宝探花<br>播放器</div>
+                        </div>
+                        <div class="window-center">
+                            <svg viewBox="0 0 200 200">
+                                <defs>
+                                    <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#7c5cfc" />
+                                        <stop offset="100%" stop-color="#2dd4bf" />
+                                    </linearGradient>
+                                </defs>
+                                <circle class="ring-bg" cx="100" cy="100" r="80" />
+                                <circle class="ring-bar" cx="100" cy="100" r="80" />
+                            </svg>
+                            <div class="ring-text">85%</div>
+                            <div class="ring-label">播放完成率</div>
+                        </div>
+                        <div class="window-right">
+                            <div class="param-item">
+                                <div class="num">20+</div>
+                                <div class="label">今日更新</div>
+                            </div>
+                            <div class="param-item">
+                                <div class="num">10,000+</div>
+                                <div class="label">海量资源</div>
+                            </div>
+                            <div class="param-item">
+                                <div class="num">5,000,000+</div>
+                                <div class="label">会员用户</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 核心优势 ==================== -->
+    <section class="section" id="section-advantage">
+        <div class="section-header">
+            <h2>为什么选择小宝探花？</h2>
+            <p class="sub">一站式观影体验，畅享高清视界</p>
+        </div>
+        <div class="advantage-grid">
+            <div class="advantage-card">
+                <div class="advantage-icon">🖥️</div>
+                <h3>高清画质</h3>
+                <p>4K超清视觉呈现，还原电影级色彩表现，每一帧都如同影院大片。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">⚡</div>
+                <h3>极速播放</h3>
+                <p>智能 CDN 分发节点覆盖全球，开启秒播不缓冲，流畅无卡顿。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">📚</div>
+                <h3>资源丰富</h3>
+                <p>万部影视资源持续上新，每日定时更新，片库规模业内领先。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">🤖</div>
+                <h3>智能推荐</h3>
+                <p>AI 算法深度学习你的观影偏好，精准推送心仪好内容。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">📱</div>
+                <h3>多端同步</h3>
+                <p>手机·平板·电脑跨设备无缝衔接，观影进度实时同步不中断。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">🛡️</div>
+                <h3>安全纯净</h3>
+                <p>严格的内容审核机制，纯净观影无广告无骚扰，放心使用。</p>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频 ==================== -->
+    <section class="section video-section" id="section-video">
+        <div class="section-header">
+            <h2>热门影片推荐</h2>
+            <p class="sub">精选优质内容，总有一部适合你</p>
+        </div>
+        <div class="video-grid">
+            <!-- 视频卡片 1 -->
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1e1b4b,#312e81);">
+                    <div class="category-tag"><i>🎭</i> 古装悬疑</div>
+                    <div class="play-btn"></div>
+                    <div class="video-duration">45分钟</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《探花奇案》</h3>
+                    <p class="video-desc">书生小宝意外卷入连环谜案，凭借过人智慧逐一破解，融合古装悬疑与轻喜剧元素的高分剧集。</p>
+                    <div class="video-meta">
+                        <span>▶ 258万</span>
+                        <span>👍 3.2万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">悬疑</span>
+                        <span class="tag">古装</span>
+                        <span class="tag">热门</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片 2 -->
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#3f2d1d,#8c5a2f);">
+                    <div class="category-tag"><i>🏛️</i> 历史权谋</div>
+                    <div class="play-btn"></div>
+                    <div class="video-duration">42分钟</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《大宋探花郎》</h3>
+                    <p class="video-desc">北宋科举背景下的宫廷权谋大戏，服化道精致，人人都在布一盘大棋，看探花郎如何翻云覆雨。</p>
+                    <div class="video-meta">
+                        <span>▶ 189万</span>
+                        <span>👍 2.1万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag">历史</span>
+                        <span class="tag">权谋</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片 3 -->
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#e8590c,#ff922b);">
+                    <div class="category-tag"><i>😂</i> 都市喜剧</div>
+                    <div class="play-btn"></div>
+                    <div class="video-duration">35分钟</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《小宝历险记》</h3>
+                    <p class="video-desc">都市奇幻冒险喜剧，笑点密集解压神剧。小宝在平凡日常中解锁不平凡奇遇，让人停不下来。</p>
+                    <div class="video-meta">
+                        <span>▶ 320万</span>
+                        <span>👍 4.5万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">喜剧</span>
+                        <span class="tag">奇幻</span>
+                        <span class="tag">热门</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片 4 -->
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#087f5b,#20c997);">
+                    <div class="category-tag"><i>🌿</i> 自然纪录</div>
+                    <div class="play-btn"></div>
+                    <div class="video-duration">50分钟</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《百花探秘》</h3>
+                    <p class="video-desc">深入原始森林的4K自然纪录片，首次记录濒危植物开花瞬间，每一帧都美到窒息，震撼心灵。</p>
+                    <div class="video-meta">
+                        <span>▶ 96万</span>
+                        <span>👍 1.2万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag">记录</span>
+                        <span class="tag">自然</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片 5 -->
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#343a40,#212529);">
+                    <div class="category-tag"><i>🎬</i> 悬疑电影</div>
+                    <div class="play-btn"></div>
+                    <div class="video-duration">92分钟</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《探花归来》</h3>
+                    <p class="video-desc">失忆探花重返故城寻找真相，步步逼近二十年前灭门惨案。层层反转的悬疑力作，结局后劲极大。</p>
+                    <div class="video-meta">
+                        <span>▶ 145万</span>
+                        <span>👍 1.8万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag">悬疑</span>
+                        <span class="tag">电影</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片 6 -->
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1864ab,#3bc9db);">
+                    <div class="category-tag"><i>💥</i> 动作冒险</div>
+                    <div class="play-btn"></div>
+                    <div class="video-duration">48分钟</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《寻宝奇兵》</h3>
+                    <p class="video-desc">废弃古墓、神秘藏宝图、惊险机关……看传奇小队如何一次次死里逃生，动作戏干净利落。</p>
+                    <div class="video-meta">
+                        <span>▶ 210万</span>
+                        <span>👍 2.8万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">动作</span>
+                        <span class="tag">冒险</span>
+                        <span class="tag">热门</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯 ==================== -->
+    <section class="section" id="section-news">
+        <div class="section-header">
+            <h2>相关资讯</h2>
+            <p class="sub">了解影视行业最新动态</p>
+            <div class="divider-line"></div>
+        </div>
+        <div class="news-grid">
+            <!-- 资讯卡片 1 -->
+            <div class="news-card">
+                <div class="news-date">2026-03-15</div>
+                <h3 class="news-title">《探花奇案》收官，播放量突破千万</h3>
+                <p class="news-desc">悬疑剧凭借扎实剧本与演员出色表现口碑持续走高，总播放量突破千万大关，成为近期最受关注的黑马作品。</p>
+                <span class="news-link">查看详情 →</span>
+            </div>
+            <!-- 资讯卡片 2 -->
+            <div class="news-card">
+                <div class="news-date">2026-03-08</div>
+                <h3 class="news-title">新剧《大宋探花郎》发布首支预告</h3>
+                <p class="news-desc">备受期待的历史权谋剧正式发布预告片，精致服化道与紧张剧情瞬间引发观众热议与期待，相关话题登上热搜。</p>
+                <span class="news-link">查看详情 →</span>
+            </div>
+            <!-- 资讯卡片 3 -->
+            <div class="news-card">
+                <div class="news-date">2026-03-01</div>
+                <h3 class="news-title">小宝探花平台3月新片单公布</h3>
+                <p class="news-desc">平台公布3月必看片单，涵盖悬疑、喜剧、纪录片等多个品类，满足不同观众群体多元观影需求，敬请期待。</p>
+                <span class="news-link">查看详情 →</span>
+            </div>
+            <!-- 资讯卡片 4 -->
+            <div class="news-card">
+                <div class="news-date">2026-02-20</div>
+                <h3 class="news-title">探花系列IP联动活动正式开启</h3>
+                <p class="news-desc">活动将推出限量徽章、独家花絮、主创直播等丰富内容，回馈平台用户一直以来的支持与喜爱，福利丰厚。</p>
+                <span class="news-link">查看详情 →</span>
+            </div>
+            <!-- 资讯卡片 5 -->
+            <div class="news-card">
+                <div class="news-date">2026-02-15</div>
+                <h3 class="news-title">悬疑短剧赛道升温，探花如何突围</h3>
+                <p class="news-desc">随着悬疑短剧市场持续升温，平台凭借差异化创作理念与制作水准，在激烈竞争中成功突出重围，稳居前茅。</p>
+                <span class="news-link">查看详情 →</span>
+            </div>
+            <!-- 资讯卡片 6 -->
+            <div class="news-card">
+                <div class="news-date">2026-02-10</div>
+                <h3 class="news-title">小宝探花独家访谈：主创团队解密幕后</h3>
+                <p class="news-desc">多位导演、编剧、主演独家分享创作灵感与花絮，深入谈论拍摄过程中的趣事与幕後挑战，带观众了解台前幕后。</p>
+                <span class="news-link">查看详情 →</span>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题 FAQ ==================== -->
+    <section class="section" id="section-faq">
+        <div class="section-header">
+            <h2>常见问题解答</h2>
+            <p class="sub">关于小宝探花影视内容，你想了解的都在这</p>
+        </div>
+        <div class="faq-list">
+            <!-- FAQ 1 -->
+            <div class="faq-item active">
+                <div class="faq-question">
+                    <i class="fas fa-question-circle"></i> 《探花奇案》中主角小宝是如何卷入案件的？
+                    <span class="faq-icon-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>小宝在进京赶考途中救下一名神秘女子</li>
+                        <li>女子临终前交给他半块雕花玉佩</li>
+                        <li>玉佩与近期连环失踪案关键证据吻合</li>
+                        <li>小宝因此被官府追查，只得自行查案</li>
+                        <li>在查案过程中逐渐揭开二十年前一桩旧案</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-question-circle"></i> 《大宋探花郎》编剧为何选择冷门的历史时期？
+                    <span class="faq-icon-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>背景设定在北宋宋真宗时期，科举制度成熟</li>
+                        <li>史料记载相对较少，创作空间更大</li>
+                        <li>编剧参考了大量宋代笔记小说与话本</li>
+                        <li>目的是呈现不同于传统「唐宋」的陌生化历史</li>
+                        <li>该时期历史事件与当下职场生态有巧妙呼应</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-question-circle"></i> 《小宝历险记》的拍摄特效是如何完成的？
+                    <span class="faq-icon-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>全片采用虚拟制片技术，LED幕墙拍摄</li>
+                        <li>特效团队曾参与多部院线电影制作</li>
+                        <li>关键场景使用了实时渲染引擎预演</li>
+                        <li>特效镜头占比约65%，远超同类网剧</li>
+                        <li>拍摄周期仍控制在90天内高效完成</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-question-circle"></i> 《百花探秘》记录了哪些独特物种？
+                    <span class="faq-icon-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>摄制组深入中国西南原始森林拍摄</li>
+                        <li>首次完整记录濒危植物「华盖木」的开花过程</li>
+                        <li>捕捉到极小种群野生兰花的传粉瞬间</li>
+                        <li>片中包含三种未被学界命名的新物种影像</li>
+                        <li>自然保护专家全程参与内容科学审核</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-question-circle"></i> 《探花归来》的结局是什么？
+                    <span class="faq-icon-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>主角最终找回了失去的记忆</li>
+                        <li>发现自己正是当年案件的目击证人</li>
+                        <li>真正的幕后主使是他的童年挚友</li>
+                        <li>两人在一个雨夜展开了最后的对峙</li>
+                        <li>结局留有开放式空间，为续作埋下伏笔</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 6 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-question-circle"></i> 《寻宝奇兵》中的道具宝藏使用了什么制作工艺？
+                    <span class="faq-icon-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>核心道具使用了3D打印 + 手工做旧工艺</li>
+                        <li>金属部分采用失蜡法精密铸造</li>
+                        <li>宝石材质使用德国进口人造水晶</li>
+                        <li>整个道具制作周期约4周</li>
+                        <li>目的让观众在视觉上相信「宝藏」的真实性</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言 ==================== -->
+    <section class="section comment-section" id="section-comment">
+        <div class="section-header">
+            <h2>用户评价</h2>
+            <p class="sub">看看大家怎么说</p>
+            <div class="divider-line"></div>
+        </div>
+        <div class="comment-container">
+            <!-- 左：留言表单 -->
+            <div class="comment-form-wrap">
+                <div class="inner">
+                    <input type="text" placeholder="你的昵称" maxlength="20">
+                    <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                    <button class="comment-submit" onclick="alert('留言发布成功！')">↑ 发布留言</button>
+                </div>
+            </div>
+            <!-- 右：评论列表 -->
+            <div class="comment-list-area">
+                <div class="comment-list" id="commentList"></div>
+                <div class="comment-list-footer-tip">
+                    向下滑动查看更多留言
+                    <i>↓↓</i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 页脚版权 ==================== -->
+    <footer class="site-footer">
+        <p>版权所有 © 2026 小宝探花视频在线播放</p>
+        <p class="copyright">免责声明：本平台视频内容仅用于个人学习、欣赏，请勿用于商业用途。</p>
+    </footer>
+    <!-- ==================== JavaScript ==================== -->
+    <!-- 粒子背景 -->
+    <script>
+        (function() {
+            var canvas = document.getElementById('particle-bg');
+            var ctx = canvas.getContext('2d');
+            var w, h;
+            var particles = [];
+            var MAX = 40;
+            function resize() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+            function Particle() {
+                this.x = Math.random() * w;
+                this.y = Math.random() * h;
+                this.vx = (Math.random() - 0.5) * 0.4;
+                this.vy = (Math.random() - 0.5) * 0.4;
+                this.r = Math.random() * 2 + 0.6;
+                this.alpha = Math.random() * 0.4 + 0.15;
+            }
+            Particle.prototype.update = function() {
+                this.x += this.vx;
+                this.y += this.vy;
+                if (this.x < -10) this.x = w + 10;
+                if (this.x > w + 10) this.x = -10;
+                if (this.y < -10) this.y = h + 10;
+                if (this.y > h + 10) this.y = -10;
+            };
+            Particle.prototype.draw = function() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(124,92,252,' + this.alpha + ')';
+                ctx.fill();
+            };
+            for (var i = 0; i < MAX; i++) {
+                particles.push(new Particle());
+            }
+            function animate() {
+                ctx.clearRect(0, 0, w, h);
+                for (var i = 0; i < particles.length; i++) {
+                    particles[i].update();
+                    particles[i].draw();
+                }
+                requestAnimationFrame(animate);
+            }
+            animate();
+        })();
+    </script>
+    <!-- 滚动进度条 + 导航栏背景 -->
+    <script>
+        var bar = document.getElementById('progress-bar');
+        var nav = document.querySelector('.navbar');
+        window.addEventListener('scroll', function() {
+            var st = document.documentElement.scrollTop;
+            var total = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = total > 0 ? (st / total) * 100 : 0;
+            bar.style.width = pct + '%';
+            if (st > 50) {
+                nav.style.background = 'rgba(11,13,26,0.95)';
+            } else {
+                nav.style.background = 'rgba(11,13,26,0.82)';
+            }
+        }, { passive: true });
+    </script>
+    <!-- FAQ 手风琴 -->
+    <script>
+        var faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(function(item) {
+            var q = item.querySelector('.faq-question');
+            q.addEventListener('click', function() {
+                var isActive = item.classList.contains('active');
+                faqItems.forEach(function(i) { i.classList.remove('active'); });
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+    <!-- 评论数据渲染 -->
+    <script>
+        (function() {
+            var comments = [{
+                user: '追剧小能手',
+                tag: '热议',
+                text: '画质太清晰了！《探花奇案》的夜景画面质感绝了',
+                likes: 328,
+                replies: 12
+            }, {
+                user: '夜猫子看片',
+                tag: '催更',
+                text: '一晚上追完8集，根本停不下来，求快点更新',
+                likes: 512,
+                replies: 8
+            }, {
+                user: '宋史迷妹',
+                tag: '观点',
+                text: '《大宋探花郎》的服化道真的满分，每一件衣服都好看',
+                likes: 186,
+                replies: 4
+            }, {
+                user: '悬疑控',
+                tag: '理性',
+                text: '希望多来点悬疑剧，最近剧荒中',
+                likes: 95,
+                replies: 3
+            }, {
+                user: '蓝光收藏家',
+                tag: '好评',
+                text: '会员充值很值，蓝光无广告，体验拉满',
+                likes: 761,
+                replies: 28
+            }, {
+                user: '通勤族小王',
+                tag: '理性',
+                text: '这个平台居然能同步播放进度，手机上看一半电脑接着看',
+                likes: 234,
+                replies: 6
+            }, {
+                user: '解压达人',
+                tag: '精彩',
+                text: '《小宝历险记》笑点太密了，解压神器',
+                likes: 410,
+                replies: 15
+            }, {
+                user: '理性派',
+                tag: '理性',
+                text: '提个建议，可以增加倍速播放按钮吗？',
+                likes: 44,
+                replies: 2
+            }, {
+                user: '弹幕爱好者',
+                tag: '好评',
+                text: '弹幕质量不错，没有太多无脑刷屏',
+                likes: 156,
+                replies: 7
+            }, {
+                user: '影视老饕',
+                tag: '观点',
+                text: '字幕可以调节大小就完美了',
+                likes: 88,
+                replies: 5
+            }, {
+                user: '自然风景控',
+                tag: '热门',
+                text: '《百花探秘》的摄影太美了，每一帧都是壁纸',
+                likes: 347,
+                replies: 11
+            }, {
+                user: '纪录片迷',
+                tag: '催更',
+                text: '希望多上一些二战题材的纪录片',
+                likes: 72,
+                replies: 1
+            }, {
+                user: '小怪兽',
+                tag: '好评',
+                text: '客服很贴心，帮我解决了播放卡顿的问题',
+                likes: 128,
+                replies: 4
+            }, {
+                user: '眼泪太咸',
+                tag: '精彩',
+                text: '《探花归来》结局看哭了，后劲太大了',
+                likes: 540,
+                replies: 32
+            }, {
+                user: '怀旧电影人',
+                tag: '热议',
+                text: '平台上的老电影资源真全，找到了好多经典',
+                likes: 289,
+                replies: 9
+            }, {
+                user: '4K挑剔党',
+                tag: '好评',
+                text: '播放速度很快，4K视频也不卡',
+                likes: 193,
+                replies: 3
+            }, {
+                user: '动作片狂魔',
+                tag: '热门',
+                text: '《寻宝奇兵》的特效做得挺像电影的',
+                likes: 276,
+                replies: 10
+            }, {
+                user: '日剧小达人',
+                tag: '讨论',
+                text: '希望开一个日剧专区，最近在补日剧',
+                likes: 119,
+                replies: 6
+            }, {
+                user: '音效控',
+                tag: '好评',
+                text: '画质和音效都比其他平台好很多',
+                likes: 364,
+                replies: 14
+            }, {
+                user: '等等等',
+                tag: '催更',
+                text: '每周都在等新剧上线，已经成为习惯',
+                likes: 204,
+                replies: 5
+            }, {
+                user: '老书虫阿正',
+                tag: '热议',
+                text: '《探花奇案》的剧本太牛了，反转再反转',
+                likes: 623,
+                replies: 26
+            }, {
+                user: '声控一枚',
+                tag: '好评',
+                text: '配音很自然，不是那种机器感很强的配音',
+                likes: 178,
+                replies: 3
+            }, {
+                user: 'iPad用户',
+                tag: '观点',
+                text: '手机客户端什么时候出iPad版？',
+                likes: 65,
+                replies: 2
+            }, {
+                user: '地铁老兵',
+                tag: '讨论',
+                text: '希望增加离线缓存功能，地铁上看',
+                likes: 309,
+                replies: 17
+            }, {
+                user: '极简主义',
+                tag: '好评',
+                text: '平台界面简洁好看，没有多余的东西',
+                likes: 141,
+                replies: 2
+            }, {
+                user: '追星少女',
+                tag: '热门',
+                text: '《大宋探花郎》的选角真的好，演员演技在线',
+                likes: 482,
+                replies: 22
+            }, {
+                user: '一口气看完',
+                tag: '催更',
+                text: '剧集更新太良心了，一次放10集',
+                likes: 267,
+                replies: 8
+            }, {
+                user: '弹幕小公举',
+                tag: '讨论',
+                text: '平台什么时候上线弹幕互动功能？',
+                likes: 54,
+                replies: 3
+            }, {
+                user: '划算先生',
+                tag: '好评',
+                text: '会员可以免费看所有内容，太划算了',
+                likes: 338,
+                replies: 12
+            }, {
+                user: '比价小能手',
+                tag: '理性',
+                text: '买了一个月会员，感觉比电影院值',
+                likes: 221,
+                replies: 7
+            }, {
+                user: '推荐算法研究员',
+                tag: '观点',
+                text: '希望首页推荐能更个性化一些',
+                likes: 72,
+                replies: 2
+            }, {
+                user: '对戏演员',
+                tag: '精彩',
+                text: '《小宝历险记》里的小宝好可爱，演技自然',
+                likes: 298,
+                replies: 9
+            }, {
+                user: '大屏党',
+                tag: '好评',
+                text: '看到有的剧有4K HDR，电视上看太震撼了',
+                likes: 451,
+                replies: 18
+            }, {
+                user: '外语学习君',
+                tag: '讨论',
+                text: '能不能支持多语言字幕？想学英语',
+                likes: 86,
+                replies: 4
+            }, {
+                user: '宝藏挖掘机',
+                tag: '热议',
+                text: '平台上的冷门佳作也很多，发掘了不少宝藏',
+                likes: 367,
+                replies: 16
+            }, {
+                user: '旅行种草姬',
+                tag: '热门',
+                text: '《百花探秘》的自然景观拍摄让人想亲自去旅行',
+                likes: 413,
+                replies: 20
+            }, {
+                user: '家长一枚',
+                tag: '好评',
+                text: '审核很严格，没有那种低俗内容，放心给孩子看',
+                likes: 589,
+                replies: 30
+            }, {
+                user: '剧集整理控',
+                tag: '观点',
+                text: '希望加一个系列剧的合集入口，方便追剧',
+                likes: 97,
+                replies: 3
+            }, {
+                user: '经典重温党',
+                tag: '好评',
+                text: '老电影修复版效果太好了，经典值得重温',
+                likes: 234,
+                replies: 8
+            }, {
+                user: '情报站站长',
+                tag: '理性',
+                text: '每日更新信息很准，不会白等',
+                likes: 158,
+                replies: 3
+            }, {
+                user: '全端用户',
+                tag: '好评',
+                text: '电脑网页端和手机端体验一致，没有落差',
+                likes: 173,
+                replies: 5
+            }, {
+                user: 'BGM收藏家',
+                tag: '精彩',
+                text: '《探花归来》里的配乐太精妙了吧，循环播放中',
+                likes: 388,
+                replies: 14
+            }, {
+                user: '日韩剧小雷达',
+                tag: '讨论',
+                text: '希望多引进一些优质日韩剧',
+                likes: 109,
+                replies: 4
+            }, {
+                user: '搜索达人',
+                tag: '好评',
+                text: '平台搜索功能很精准，一键找到想看的',
+                likes: 167,
+                replies: 2
+            }, {
+                user: '社群安利王',
+                tag: '热门',
+                text: '追剧群的大家都用这个平台，一起看片聊天很愉快',
+                likes: 294,
+                replies: 11
+            }, {
+                user: '动作片老炮',
+                tag: '精彩',
+                text: '《寻宝奇兵》的动作戏干净利落，好久没看过这么爽的',
+                likes: 322,
+                replies: 13
+            }, {
+                user: '性价比研究员',
+                tag: '理性',
+                text: '会员性价比很高，朋友被我安利了也买了',
+                likes: 208,
+                replies: 6
+            }, {
+                user: '算法认可者',
+                tag: '好评',
+                text: '首页推荐算法越来越懂我了，推的都是喜欢的',
+                likes: 243,
+                replies: 7
+            }, {
+                user: '数据控',
+                tag: '讨论',
+                text: '希望平台能推出年度盘点报告',
+                likes: 132,
+                replies: 4
+            }, {
+                user: '宿舍影视君',
+                tag: '好评',
+                text: '整体体验很好，已经推荐给全宿舍了',
+                likes: 365,
+                replies: 15
+            }];
+            // 生成近30天随机时间戳
+            var now = Date.now();
+            var dayMs = 24 * 60 * 60 * 1000;
+            var tagPool = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'];
+            var avatarColors = ['#7c5cfc', '#2dd4bf', '#f59e0b', '#ef4444', '#8b5cf6', '#ec4899', '#14b8a6', '#f97316'];
+            var list = document.getElementById('commentList');
+            var html = '';
+            comments.forEach(function(c, i) {
+                var time = new Date(now - Math.floor(Math.random() * 30 * dayMs));
+                var y = time.getFullYear();
+                var m = ('0' + (time.getMonth() + 1)).slice(-2);
+                var d = ('0' + time.getDate()).slice(-2);
+                var hh = ('0' + time.getHours()).slice(-2);
+                var mm = ('0' + time.getMinutes()).slice(-2);
+                var timeStr = y + '-' + m + '-' + d + ' ' + hh + ':' + mm;
+                var tag = c.tag || tagPool[Math.floor(Math.random() * tagPool.length)];
+                var avatarColor = avatarColors[Math.floor(Math.random() * avatarColors.length)];
+                var avatarText = c.user.charAt(0);
+                html += '<div class="comment-card">' +
+                    '<div class="comment-header">' +
+                    '<div class="comment-avatar" style="background:' + avatarColor + '">' + avatarText + '</div>' +
+                    '<span class="comment-username">' + c.user + '</span>' +
+                    '<span class="comment-time">' + timeStr + '</span>' +
+                    '</div>' +
+                    '<div class="comment-tag-row"><span class="tag-comment">#' + tag + '</span></div>' +
+                    '<p class="comment-text">' + c.text + '</p>' +
+                    '<div class="comment-footer">' +
+                    '<span class="reply-btn">回复</span>' +
+                    '<span class="like-icon">👍 <span>' + c.likes + '</span></span>' +
+                    '<span class="reply-icon">💬 <span>' + c.replies + '</span></span>' +
+                    '</div></div>';
+            });
+            // 按时间降序（模拟：生成时就已是倒序）
+            list.innerHTML = html;
+        })();
+    </script>
+    <!-- ==================== 结构化数据 JSON-LD ==================== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [{
+                "@type": "FAQPage",
+                "mainEntity": [{
+                    "@type": "Question",
+                    "name": "《探花奇案》中主角小宝是如何卷入案件的？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "小宝在进京赶考途中救下一名神秘女子，女子临终前交给他半块雕花玉佩，玉佩与近期连环失踪案关键证据吻合，小宝因此被官府追查，只得自行查案，在查案过程中逐渐揭开二十年前一桩旧案。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "《大宋探花郎》编剧为何选择冷门的历史时期？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "该剧背景设定在北宋宋真宗时期，科举制度成熟，史料记载相对较少创作空间更大。编剧参考了大量宋代笔记小说与话本，目的是呈现不同于传统唐宋的陌生化历史。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "《小宝历险记》的拍摄特效是如何完成的？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "全片采用虚拟制片技术，LED幕墙拍摄，特效团队曾参与多部院线电影制作。关键场景使用实时渲染引擎预演，特效镜头占比约65%，拍摄周期控制在90天内完成。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "《百花探秘》记录了哪些独特物种？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "摄制组深入中国西南原始森林拍摄，首次完整记录濒危植物华盖木的开花过程，捕捉到极小种群野生兰花的传粉瞬间，片中发现三种未被命名的新物种影像。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "《探花归来》的结局是什么？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "主角最终找回失去的记忆，发现自己正是当年案件的目击证人，真正的幕后主使是童年挚友，两人在雨夜展开最后对峙，结局保留开放式空间为续作埋伏笔。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "《寻宝奇兵》中的道具宝藏使用了什么制作工艺？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "核心道具使用3D打印加手工做旧工艺，金属部分采用失蜡法精密铸造，宝石材质使用德国进口人造水晶，整个道具制作周期约4周。"
+                    }
+                }]
+            }, {
+                "@type": "VideoObject",
+                "name": "小宝探花视频在线播放-精选视频",
+                "description": "小宝探花视频在线播放平台精选影视内容，涵盖悬疑、喜剧、历史、动作、纪录片等多元题材。",
+                "thumbnailUrl": "https://www.xiaobaotanhua.com/thumbnail.jpg",
+                "uploadDate": "2026-03-15T08:00:00+08:00",
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "小宝探花视频在线播放"
+                }
+            }, {
+                "@type": "Article",
+                "headline": "相关资讯动态",
+                "description": "小宝探花视频在线播放平台最新影视资讯与行业动态。",
+                "author": {
+                    "@type": "Organization",
+                    "name": "小宝探花视频在线播放"
+                },
+                "datePublished": "2026-03-15"
+            }]
+        }
+    </script>
+</body>
+</html>
